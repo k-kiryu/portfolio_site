@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobby</title>
+    <meta name="description" content="自分のことを紹介するプロフィールサイトです。">
+
+    <!-- OGP -->
+    <meta property="og:title" content="Blog | Profile Site">
+    <meta property="og:description" content="日々の学習記録や資格試験についてブログ形式で紹介しています。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://k-kiryu.github.io/profile-site-ver.0.6/">
+    <meta property="og:image" content="img/org.png">
+    <meta property="og:site_name" content="KIRYU KOJIMA Profile">
+
+    <link rel="icon" href="img/favicon.ico">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome-animation/0.2.1/font-awesome-animation.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/blog.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="js/main.js"></script>
+</head>
+
+<body>
+    <header id="header">
+        <h1 class="logo">
+            <a href="index.html">
+                <img src="img/logo.png" alt="Profile">
+            </a>
+        </h1>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <nav class="navi">
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="hobby.html">Hobby</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="skill.html">Skill</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <article class="blog-detail wrapper">
+            <header class="article-header">
+                <div class="article-meta">
+                    <span class="blog-tag">セキュリティ</span>
+                    <time class="blog-date">2026/08/10</time>
+                </div>
+                <h1 class="article-title">初めてCTFに参加しました</h1>
+                <div class="article-eyecatch">
+                    <img src="img/blog/blog1_ctf.jpg" alt="アイキャッチ">
+                </div>
+            </header>
+            <div class="article-body">
+                <p>先日、SEA/J主催のCTF（Capture The Flag）に、チームで初参加してきました。</p>
+                <p>これまでセキュリティの勉強は少しずつ進めていましたが、実際の大会形式でチームとして挑むのは今回が初めての経験でした。</p>
+                <h2>初めてのCTFに挑んだ結果</h2>
+                <p>結果から言うと、残念ながら上位入賞には届きませんでした。</p>
+                <p>制限時間内に思うようにスコアを伸ばすことができず、上位チームとレベルの差を身をもって実感することとなりました。</p>
+                <h2>実際に参加して感じたこと・学んだこと</h2>
+                <p>悔しい結果にはなりましたが、参加したことで得られた学びや収穫は想像以上に大きかったです。</p>
+                <ul>
+                    <li><strong>自分の実力不足と知識の偏りを発見できた</strong><br>普段の座学だけでは気づけなかった「実践でのコマンドの使い方」や「問題へのアプローチ方法」を学べた。
+                    </li>
+                    <li><strong>チームで協力して解く楽しさ</strong><br>チームで役割分担しながら問題を解くことで、それぞれが得意な分野を活かすことができました。
+                    </li>
+                    <li><strong>とにかく難しかった</strong><br>問題の難易度は想像以上で、フラグにたどり着けずあきらめた問題も多く、セキュリティの奥深さを知る最高の機会になりました。
+                    </li>
+                </ul>
+
+                <h2>今後の目標</h2>
+
+                <p>今回の初参加を通して、自分の実力不足と今後の課題がクリアになりました。次は1問題でも多く自力でフラグを獲得できるように、今後も勉強を続けたいと思います。</p>
+
+                <p>CTFに参加する機会がまた来たら、リベンジしたいと思います。</p>
+            </div>
+            <div class="back-to-blog">
+                <a href="blog.html" class="blog-btn">← ブログ一覧に戻る</a>
+            </div>
+        </article>
+    </main>
+    <footer id="footer">
+        <div class="inner wrapper">
+            <div class="logo">
+                <img src="img/logo.png" alt="">
+            </div>
+            <p class="copyright">©K.Kiryu</p>
+        </div>
+    </footer>
+</body>
+
+</html>

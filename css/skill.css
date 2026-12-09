@@ -1,0 +1,90 @@
+/*-------------------------------------------
+Skill
+-------------------------------------------*/
+/* #skill .social-links {
+    margin-bottom: 20px;
+}
+
+#skill .social-links .social-icon {
+    font-size: 32px;
+    color: #333;
+} */
+
+/*-------------------------------------------
+Project
+-------------------------------------------*/
+.project-list {
+    margin-bottom: 80px;
+}
+
+.project-list .post-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px 20px;
+    margin-bottom: 40px;
+}
+
+.project-list .post-list li .img {
+    margin-bottom: 10px;
+    transition: transform 0.3s;
+}
+
+.project-list .post-list li .img:hover {
+    transform: scale(1.03);
+}
+
+.project-list .post-list li .img img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border: solid 2px #777;
+    border-radius: 30px;
+}
+
+.project-list .post-list li .title {
+    font-size: 24px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.youtube {
+    margin-bottom: 100px;
+}
+.youtube iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+}
+.youtube p {
+    font-size: 24px;
+}
+.app {
+    margin-bottom: 100px;
+    display: flex;
+    justify-content: center;
+}
+.app iframe {
+    width: 100%;
+    max-width: 375px;
+    aspect-ratio: 9/16;
+    max-height: 95vh;
+}
+/*-----------------------------------------------
+スマートフォン
+-----------------------------------------------*/
+@media screen and (max-width: 767px) {
+    /*-------------------------------------------
+    Project
+    -------------------------------------------*/
+    .project-list .post-list {
+        gap: 24px;
+    }
+
+    .project-list .post-list li .img img {
+        border-radius: 20px;
+    }
+
+    .project-list .post-list li .title {
+        font-size: 18px;
+    }
+}

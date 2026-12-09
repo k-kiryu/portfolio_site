@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobby</title>
+    <meta name="description" content="自分のことを紹介するプロフィールサイトです。">
+
+    <!-- OGP -->
+    <meta property="og:title" content="Hobby | Profile Site">
+    <meta property="og:description" content="映画・ゲーム・読書など、好きなことを紹介しています。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://k-kiryu.github.io/profile-site-ver.0.6/">
+    <meta property="og:image" content="img/org.png">
+    <meta property="og:site_name" content="KIRYU KOJIMA Profile">
+
+    <link rel="icon" href="img/favicon.ico">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome-animation/0.2.1/font-awesome-animation.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/hobby.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="js/main.js"></script>
+</head>
+
+<body>
+    <header id="header">
+        <h1 class="logo">
+            <a href="index.html">
+                <img src="img/logo.png" alt="Profile">
+            </a>
+        </h1>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <nav class="navi">
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="hobby.html">Hobby</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="skill.html">Skill</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="hobby" class="wrapper">
+            <h2 class="section-title">Hobby</h2>
+            <ul class="hobby-item">
+                <li>
+                    <div class="hobby-icon">
+                        <i class="fa-solid fa-clapperboard faa-bounce animated-hover"></i>
+                    </div>
+                    <p class="title">Movie</p>
+                    <p>ハマるきっかけになった映画は「イエスマン」です</p>
+                </li>
+                <li>
+                    <div class="hobby-icon">
+                        <i class="fa-solid fa-gamepad faa-bounce animated-hover"></i>
+                    </div>
+                    <p class="title">Game</p>
+                    <p>好きなジャンルはオープンワールドやJRPGです。</p>
+                </li>
+                <li>
+                    <div class="hobby-icon">
+                        <i class="fa-solid fa-book faa-bounce animated-hover"></i>
+                    </div>
+                    <p class="title">Reading</p>
+                    <p>最近は小説を読むことが好きです。</p>
+                </li>
+            </ul>
+            <div class="rank-container">
+                <h3 class="rank-title">個人的おすすめ映画ランキング</h3>
+                <p class="rank-description">これまで鑑賞した映画は200本以上。今年は、100本以上鑑賞を目指しています。</p>
+                <ul class="section-list">
+                    <li class="section-card">
+                        <div class="section-icon"><i class="fa-solid fa-film"></i></div>
+                        <div class="section-body">
+                            <h3>1位：ショーシャンクの空に</h3>
+                            <p>希望を失わない主人公が魅力的。ラストシーンは映画史上最高に好き。</p>
+                        </div>
+                    </li>
+                    <li class="section-card">
+                        <div class="section-icon"><i class="fa-solid fa-music"></i></div>
+                        <div class="section-body">
+                            <h3>2位：天使にラブ・ソングを...</h3>
+                            <p>音楽と笑いと感動が詰まった一本。何度見ても元気になれる。</p>
+                        </div>
+                    </li>
+                    <li class="section-card">
+                        <div class="section-icon"><i class="fa-solid fa-torii-gate"></i></div>
+                        <div class="section-body">
+                            <h3>3位：国宝</h3>
+                            <p>芸にすべてを懸ける主人公の生き様が切なくも美しい。圧倒的な熱量に引き込まれる。</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="rank-container">
+                <h3 class="rank-title">個人的おすすめゲームランキング</h3>
+                <p class="rank-description">ゲームばかりしてきた僕がおすすめするゲームを３つご紹介します。</p>
+                <ul class="section-list">
+                    <li class="section-card">
+                        <div class="section-icon"><i class="fa-solid fa-motorcycle"></i></div>
+                        <div class="section-body">
+                            <h3>1位：DEATH STRANDING</h3>
+                            <p>世界観と音楽が素晴らしい作品。広大なマップをバイクで探索するのは爽快。</p>
+                        </div>
+                    </li>
+                    <li class="section-card">
+                        <div class="section-icon"><i class="fa-solid fa-bolt-lightning"></i></div>
+                        <div class="section-body">
+                            <h3>2位：ドラゴンクエストXI</h3>
+                            <p>いわずと知れた名作。個性的な仲間とストーリーが魅力的。</p>
+                        </div>
+                    </li>
+                    <li class="section-card">
+                        <div class="section-icon"><i class="fa-solid fa-cube"></i></div>
+                        <div class="section-body">
+                            <h3>3位：Terraria</h3>
+                            <p>冒険も建築も思いのままに楽しめる2Dサンドボックス。気づけば時間が溶けていく...。</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="rank-container">
+                <h3 class="rank-title">個人的おすすめ小説ランキング</h3>
+                <p class="rank-description">読書数はまだまだ少ないですが、心温まる作品やミステリーが好きです。</p>
+                <ul class="section-list">
+                    <li class="section-card">
+                        <div class="section-icon"><i class="fa-solid fa-broom"></i></div>
+                        <div class="section-body">
+                            <h3>1位：西の魔女が死んだ</h3>
+                            <p>おばあちゃんとの丁寧な暮らしや言葉に心が解きほぐされる。温かく優しい名作。</p>
+                        </div>
+                    </li>
+                    <li class="section-card">
+                        <div class="section-icon"><i class="fa-solid fa-mug-saucer"></i></div>
+                        <div class="section-body">
+                            <h3>2位：虹の岬の喫茶店</h3>
+                            <p>悩みを抱えた人たちが、店主と一杯のコーヒーに癒やされていく。読後に優しい余韻が残る一冊。</p>
+                        </div>
+                    </li>
+                    <li class="section-card">
+                        <div class="section-icon"><i class="fa-solid fa-ship"></i></div>
+                        <div class="section-body">
+                            <h3>3位：方舟</h3>
+                            <p>極限状態で突きつけられる選択肢と想像を超える結末。衝撃的な展開にページをめくる手が止まらない。</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    <footer id="footer">
+        <div class="inner wrapper">
+            <div class="logo">
+                <img src="img/logo.png" alt="">
+            </div>
+            <p class="copyright">©K.Kiryu</p>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,203 @@
+@charset "UTF-8";
+
+/*-------------------------------------------
+Blog
+-------------------------------------------*/
+.blog {
+    padding: 60px 0 80px;
+}
+
+.blog-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin: 0 40px;
+}
+
+.blog-card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-card:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.blog-card-img img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+}
+
+.blog-card-inner {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-meta {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.blog-tag {
+    font-size: 12px;
+    font-weight: 500;
+    color: #fff;
+    background: #777;
+    padding: 3px 10px;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+.blog-date {
+    font-size: 13px;
+    color: #999;
+}
+
+.blog-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.blog-excerpt {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.blog-btn-wrap {
+    margin-top: auto;
+    text-align: right;
+}
+
+.blog-btn {
+    display: inline-block;
+    font-size: 13px;
+    color: #333;
+    background: #f0f0f0;
+    padding: 8px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s;
+}
+
+.blog-btn:hover {
+    background: #333;
+    color: #fff;
+}
+/*-------------------------------------------
+Blog Detail (記事詳細ページ)
+-------------------------------------------*/
+.blog-detail {
+    max-width: 800px; /* 読みやすいように本文幅を制限 */
+    margin: 0 auto;
+    padding: 60px 20px 80px;
+}
+
+/* 2. 記事ヘッダー */
+.article-header {
+    margin-bottom: 40px;
+}
+
+.article-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.article-title {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #333;
+    margin-bottom: 24px;
+}
+
+.article-eyecatch img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* 3. 記事本文 */
+.article-body {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 60px;
+}
+
+.article-body p {
+    margin-bottom: 24px;
+}
+
+/* 見出しデザイン */
+.article-body h2 {
+    font-size: 22px;
+    font-weight: 700;
+    padding-left: 12px;
+    border-left: 4px solid #333;
+    margin: 40px 0 20px;
+}
+
+.article-body h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 30px 0 16px;
+}
+
+/* リスト表示 */
+.article-body ul {
+    margin-bottom: 24px;
+    padding-left: 20px;
+}
+
+.article-body li {
+    list-style: disc;
+    margin-bottom: 8px;
+}
+
+/* 5. 一覧に戻るボタン */
+.back-to-blog {
+    text-align: center;
+    border-top: 1px solid #e0e0e0;
+    padding-top: 40px;
+}
+
+/*-------------------------------------------
+スマートフォン
+-------------------------------------------*/
+@media screen and (max-width: 767px) {
+    .blog {
+        padding: 40px;
+    }
+
+    .blog-list {
+        grid-template-columns: 1fr;
+    }
+
+    .blog-card-inner {
+        padding: 16px;
+    }
+
+    .blog-title {
+        font-size: 16px;
+    }
+
+    .blog-excerpt {
+        font-size: 13px;
+    }
+}
